@@ -225,3 +225,77 @@
 {"_e":"metro:config","_t":1795205187984,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
 {"_e":"expo:dev-tools-plugin:load","_t":1795205188210,"plugins":[]}
 {"_e":"metro:instantiate","_t":1795205188713,"atlas":false,"workers":7,"host":"::","port":8081}
+{"_e":"root:init","_t":1796150488023,"format":"v0-jsonl","version":"57.0.34"}
+{"_e":"env:mode","_t":1796150488023,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1796150488024,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1796150488188,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1796150488435,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1796150488638,"plugins":[]}
+{"_e":"metro:instantiate","_t":1796150489148,"atlas":false,"workers":7,"host":"::","port":8081}
+{"_e":"root:init","_t":1796150564903,"format":"v0-jsonl","version":"57.0.34"}
+{"_e":"env:mode","_t":1796150564904,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1796150564905,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1796150565066,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../../../app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1796150565321,"serverRoot":"../../..","projectRoot":"../../..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1796150565622,"plugins":[]}
+{"_e":"metro:instantiate","_t":1796150566053,"atlas":false,"workers":7,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1796150574361,"id":"1","platform":"android","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1796150574362,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1796150574369,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1796150574876,"id":"1","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1796150574976,"id":"1","progress":0.04000000000000001,"total":4,"current":2}
+{"_e":"metro:bundling:progress","_t":1796150575076,"id":"1","progress":0.04000000000000001,"total":7,"current":2}
+{"_e":"metro:bundling:progress","_t":1796150575084,"id":"1","progress":0.09,"total":7,"current":3}
+{"_e":"metro:bundling:progress","_t":1796150575188,"id":"1","progress":0.09,"total":106,"current":5}
+{"_e":"metro:bundling:progress","_t":1796150575294,"id":"1","progress":0.09,"total":106,"current":7}
+{"_e":"metro:bundling:progress","_t":1796150575395,"id":"1","progress":0.09,"total":119,"current":10}
+{"_e":"metro:bundling:progress","_t":1796150575496,"id":"1","progress":0.09,"total":132,"current":16}
+{"_e":"metro:bundling:progress","_t":1796150575603,"id":"1","progress":0.09,"total":140,"current":22}
+{"_e":"metro:bundling:progress","_t":1796150575703,"id":"1","progress":0.09,"total":196,"current":31}
+{"_e":"metro:bundling:progress","_t":1796150575804,"id":"1","progress":0.09,"total":211,"current":46}
+{"_e":"metro:bundling:progress","_t":1796150575903,"id":"1","progress":0.09329318464312601,"total":239,"current":73}
+{"_e":"metro:bundling:progress","_t":1796150576004,"id":"1","progress":0.14699495383461703,"total":253,"current":97}
+{"_e":"metro:bundling:progress","_t":1796150576107,"id":"1","progress":0.18584324938505914,"total":283,"current":122}
+{"_e":"metro:bundling:progress","_t":1796150576227,"id":"1","progress":0.1923668821175746,"total":285,"current":125}
+{"_e":"metro:bundling:progress","_t":1796150576329,"id":"1","progress":0.21946270594919243,"total":333,"current":156}
+{"_e":"metro:bundling:progress","_t":1796150576430,"id":"1","progress":0.23491437838005602,"total":359,"current":174}
+{"_e":"metro:bundling:progress","_t":1796150576535,"id":"1","progress":0.2853808864265928,"total":380,"current":203}
+{"_e":"metro:bundling:progress","_t":1796150576635,"id":"1","progress":0.3101717968826586,"total":404,"current":225}
+{"_e":"metro:bundling:progress","_t":1796150576735,"id":"1","progress":0.34027777777777785,"total":432,"current":252}
+{"_e":"metro:bundling:progress","_t":1796150576849,"id":"1","progress":0.36158764967299967,"total":454,"current":273}
+{"_e":"metro:bundling:progress","_t":1796150576949,"id":"1","progress":0.4078807993785749,"total":476,"current":304}
+{"_e":"metro:bundling:progress","_t":1796150577056,"id":"1","progress":0.47406611126041387,"total":488,"current":336}
+{"_e":"metro:bundling:progress","_t":1796150577156,"id":"1","progress":0.4931034901562292,"total":497,"current":349}
+{"_e":"metro:bundling:progress","_t":1796150577256,"id":"1","progress":0.5515031978416017,"total":509,"current":378}
+{"_e":"metro:bundling:progress","_t":1796150577356,"id":"1","progress":0.6192874326280848,"total":521,"current":410}
+{"_e":"metro:bundling:progress","_t":1796150577456,"id":"1","progress":0.7061111191429686,"total":526,"current":442}
+{"_e":"metro:bundling:progress","_t":1796150577562,"id":"1","progress":0.7083252783628229,"total":543,"current":457}
+{"_e":"metro:bundling:progress","_t":1796150577662,"id":"1","progress":0.7437921670725903,"total":567,"current":489}
+{"_e":"metro:bundling:progress","_t":1796150577762,"id":"1","progress":0.8255915576694411,"total":580,"current":527}
+{"_e":"metro:bundling:progress","_t":1796150577864,"id":"1","progress":0.8567720784099447,"total":605,"current":560}
+{"_e":"metro:bundling:progress","_t":1796150577964,"id":"1","progress":0.882740078602247,"total":612,"current":575}
+{"_e":"metro:bundling:progress","_t":1796150578064,"id":"1","progress":0.882740078602247,"total":647,"current":600}
+{"_e":"metro:bundling:progress","_t":1796150578164,"id":"1","progress":0.882740078602247,"total":678,"current":632}
+{"_e":"metro:bundling:progress","_t":1796150578264,"id":"1","progress":0.882740078602247,"total":694,"current":647}
+{"_e":"metro:bundling:progress","_t":1796150578380,"id":"1","progress":0.882740078602247,"total":714,"current":664}
+{"_e":"metro:bundling:progress","_t":1796150578480,"id":"1","progress":0.9065332237944012,"total":731,"current":696}
+{"_e":"metro:bundling:progress","_t":1796150578591,"id":"1","progress":0.9445654102353187,"total":747,"current":726}
+{"_e":"metro:bundling:progress","_t":1796150578692,"id":"1","progress":0.9814696270937076,"total":752,"current":745}
+{"_e":"metro:bundling:progress","_t":1796150578796,"id":"1","progress":0.9946949695683843,"total":753,"current":751}
+{"_e":"metro:bundling:progress","_t":1796150579375,"id":"1","progress":0.9973457211437561,"total":753,"current":752}
+{"_e":"metro:bundling:progress","_t":1796150579474,"id":"1","progress":0.9973562470255593,"total":756,"current":755}
+{"_e":"metro:bundling:progress","_t":1796150579614,"id":"1","progress":0.999,"total":756,"current":756}
+{"_e":"metro:bundling:progress","_t":1796150579716,"id":"1","progress":0.999,"total":767,"current":767}
+{"_e":"metro:bundling:done","_t":1796150579918,"id":"1","total":767,"ms":5556.002333}
+{"_e":"metro:client_log","_t":1796150581898,"level":"warn","data":["[expo-notifications] Push notifications (remote notifications) are unavailable in Expo Go on Android since SDK 53. Local notifications remain available. Use a development build for push notifications: https://docs.expo.dev/develop/development-builds/introduction/"]}
+{"_e":"metro:client_log","_t":1796150581899,"level":"warn","data":["`expo-notifications` functionality is not fully supported in Expo Go:\nWe recommend you instead use a development build to avoid limitations. Learn more: https://expo.fyi/dev-client."]}
+{"_e":"metro:client_log","_t":1796150581899,"level":"warn","data":["SafeAreaView has been deprecated and will be removed in a future release. Please use 'react-native-safe-area-context' instead. See https://github.com/AppAndFlow/react-native-safe-area-context"]}
+{"_e":"metro:client_log","_t":1796150800422,"level":"log","data":["Notification permission status:","granted"]}
+{"_e":"metro:client_log","_t":1796150825584,"level":"log","data":["Notification permission status:","granted"]}
+{"_e":"metro:bundling:started","_t":1796150950713,"id":"5","platform":"android","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1796150950713,"id":"5","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1796150950770,"id":"5","total":1,"ms":56.860125}
+{"_e":"metro:client_log","_t":1796150952810,"level":"warn","data":["[expo-notifications] Push notifications (remote notifications) are unavailable in Expo Go on Android since SDK 53. Local notifications remain available. Use a development build for push notifications: https://docs.expo.dev/develop/development-builds/introduction/"]}
+{"_e":"metro:client_log","_t":1796150952810,"level":"warn","data":["`expo-notifications` functionality is not fully supported in Expo Go:\nWe recommend you instead use a development build to avoid limitations. Learn more: https://expo.fyi/dev-client."]}
+{"_e":"metro:client_log","_t":1796150952812,"level":"warn","data":["SafeAreaView has been deprecated and will be removed in a future release. Please use 'react-native-safe-area-context' instead. See https://github.com/AppAndFlow/react-native-safe-area-context"]}
+{"_e":"metro:client_log","_t":1796150979134,"level":"log","data":["Notification permission status:","denied"]}

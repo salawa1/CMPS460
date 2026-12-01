@@ -1,18 +1,17 @@
-# Module 10 Assignment - My Location Journal
+# Module 12 Assignment - Notifications
 
 **Sam Alawadhi** 
 
 ## App Description
 
-A React Native app that allows users to capture a photo, attach their current coordinates, write a note, and save a timestamped journal entry.
-Saved entries appear in a scrollable list and remain present after restarting.
+A React Native app that allows users to enter a custom message and schedule a notification for 5 or 30 seconds later.
 
 ## Installation and Run Instructions
 
 Install these dependencies:
 
 ```bash
-npx expo install expo-camera expo-location expo-file-system @react-native-async-storage/async-storage
+npx expo install expo-notifications
 ```
 To run the application:
 
@@ -25,32 +24,32 @@ To run the application:
    ```
 3. Press `a` to open the project on Android.
 
+## Smart Reminder Test Log
+
+| Test | Steps | Results |
+|---|---|---|
+| 5-second reminder | Enter text and select 5 seconds. | A notification with that message appears after approximately 5 seconds. |
+| 30-second reminder | Enter text and select 30 seconds. | A notification with that message appears after approximately 30 seconds. |
+| Empty message | Leave the textbox empty and select neither button. | The app asks for a message and does not schedule a reminder. |
+| Permission denied | Turn off Expo Go notifications in Android Settings or deny notifications if prompted. Enter a message and select a button. | The app shows a permission-denied message. |
+| Background notification | Schedule a reminder and press Android's Home button. | The notification appears while the app is in the background. |
+
 ## Screenshots
 
-**Home**
+**Notification in App**
 
-<img src="screenshots/home.png" width="250">
+<img src="screenshots/appscreen.png" width="250">
 
-**Location Permissions**
+**Notification Outside of App**
 
-<img src="screenshots/location.png" width="250">
+<img src="screenshots/homescreen.jpeg" width="250">
 
-**Camera Permissions**
+**Notification Permissions**
 
-<img src="screenshots/camera.png" width="250">
+<img src="screenshots/permissions.png" width="250">
 
-**Editing the Journal**
+**Error Message**
 
-<img src="screenshots/editing.png" width="250">
+<img src="screenshots/error.png" width="250">
 
-**Journal List**
-
-<img src="screenshots/journal.png" width="250">
-
-## Reflection
-
-One challenge I faced during this assignment was getting photos to actually display in the application. At first, the camera would show a simulated scene created by the emulator for testing reasons. However, whenever I took the photo, it would return a black image with a time stamp on the photo. It took a while to figure out how to fix this issue, but I changed the camera path in the Android Emulator to be the webcam of my computer. After a change to `launchCameraAsync`, the app now opens a camera window instead of an in-app viewfinder, which seems to have fixed it.
-
-As for permissions, the app requests camera permission when pressing the "Open Camera" button and location permission when pressing the "Get Current Location" button. If permission is denied, it displays an error message instead of continuing.
-
-For privacy, the app does not upload entries anywhere or collect location details in the background. Even though entries aren't being uploaded to the cloud, local storage is not automatically encrypted. I used pre-set coordinates that point to a general area of Point Park's campus and nonsensitive images during testing.
+<img src="screenshots/denial.png" width="250">
